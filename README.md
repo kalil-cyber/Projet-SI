@@ -25,6 +25,12 @@ Projet-SI/
 ├── S1_Processus_TOBE_SuiviDemandesStages.bpmn  ← processus cible (BPMN 2.0)
 ├── S2_Rapport_SuiviDemandesStages.pdf          ← rapport de la séance 2
 ├── schema.sql                                  ← script PostgreSQL de la base de données
+├── demo/
+│   └── CONDE_Ibrahima_Kalil.mp4                ← vidéo de démonstration du MVP
+├── docs/                                       ← séances 3-4 : résumé, schéma corrigé, périmètre MVP, journal
+├── .github/
+│   ├── copilot-instructions.md                 ← règles du projet pour l'agent
+│   └── agents/developpeur.agent.md             ← agent « Développeur » (plan avant action)
 └── mvp/                                        ← code de l'application (NestJS + React)
 ```
 
@@ -43,6 +49,12 @@ SWOT du processus actuel, processus cible (TO-BE) en BPMN 2.0, 20 exigences prio
 createdb suivi_stages
 psql -d suivi_stages -f schema.sql
 ```
+
+## Séances 3 et 4 : développement du MVP
+
+- **Partie A, analyse :** [résumé du projet](docs/00-resume-projet.md), [relecture critique du schéma](docs/01-schema-corrige.md), [périmètre du MVP](docs/02-mvp.md).
+- **Partie B, instructions et agent :** [.github/copilot-instructions.md](.github/copilot-instructions.md) et [agent Développeur](.github/agents/developpeur.agent.md).
+- **Partie C, construction :** code dans [mvp/](mvp/), suivi dans [docs/journal.md](docs/journal.md), vidéo dans [demo/](demo/).
 
 ## MVP : l'application
 

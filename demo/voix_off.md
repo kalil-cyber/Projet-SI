@@ -1,6 +1,6 @@
 # Texte de la voix off – démo MVP Suivi Stages
 
-Vidéo : `demo_sans_voix.mp4` (2 min 40 s, 1280×720, muette).
+Vidéo : `CONDE_Ibrahima_Kalil.mp4` (2 min 39 s, 1280×720).
 Lisez chaque bloc quand la vidéo atteint le temps indiqué. Le titre d'étape s'affiche en bas à droite de l'écran.
 
 | Temps | À l'écran | Texte à dire |
@@ -25,7 +25,7 @@ Lisez chaque bloc quand la vidéo atteint le temps indiqué. Le titre d'étape s
 ## Ajouter la voix avec Clipchamp (Windows 11)
 
 1. Ouvrez **Clipchamp** (menu Démarrer), puis **Créer une vidéo**.
-2. Importez `demo_sans_voix.mp4` et glissez-la sur la timeline.
+2. Importez `CONDE_Ibrahima_Kalil.mp4` et glissez-la sur la timeline.
 3. Menu **Enregistrer et créer**, puis **Audio** : enregistrez votre voix en lisant le tableau ci-dessus. Vous pouvez aussi enregistrer en plusieurs morceaux et les placer aux bons temps.
 4. **Exporter**, en **720p**.
-5. Renommez le fichier en `NOM_Prenom.mp4`, puis placez-le dans le dossier `demo/` à la racine du dépôt (100 Mo maximum).
+5. Gardez le nom `CONDE_Ibrahima_Kalil.mp4` et remplacez le fichier dans `demo/` (100 Mo maximum).
