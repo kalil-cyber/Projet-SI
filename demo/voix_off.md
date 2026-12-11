@@ -1,6 +1,6 @@
 # Texte de la voix off – démo MVP Suivi Stages
 
-Vidéo : `CONDE_Ibrahima_Kalil.mp4` (2 min 39 s, 1280×720).
+Vidéo : `CONDE_Ibrahima_Kalil.mp4` (2 min 51 s, avec voix off).
 Lisez chaque bloc quand la vidéo atteint le temps indiqué. Le titre d'étape s'affiche en bas à droite de l'écran.
 
 | Temps | À l'écran | Texte à dire |
