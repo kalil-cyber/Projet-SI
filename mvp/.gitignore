@@ -1,0 +1,14 @@
+# Dépendances et fichiers générés
+node_modules/
+dist/
+
+# Données locales : base SQLite et fichiers déposés
+backend/data/
+backend/uploads/
+
+# Secrets et fichiers système
+.env
+*.log
+.DS_Store
+Thumbs.db
+dist-demo/

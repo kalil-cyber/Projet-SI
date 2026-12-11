@@ -1,0 +1,18 @@
+{
+  "name": "suivi-stages-mvp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MVP – Système de suivi et de gestion des demandes de stages (EIGSI)",
+  "workspaces": ["backend", "frontend"],
+  "scripts": {
+    "seed": "npm run seed -w backend",
+    "dev": "concurrently -n API,WEB -c blue,green \"npm run start:dev -w backend\" \"npm run dev -w frontend\"",
+    "build": "npm run build -w backend && npm run build -w frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  },
+  "overrides": {
+    "rollup": "npm:@rollup/wasm-node@4.68.8"
+  }
+}

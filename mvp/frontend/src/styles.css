@@ -1,0 +1,122 @@
+/* Style sobre inspiré des maquettes du S2 : gris, une couleur d'accent, beaucoup d'air. */
+:root {
+  --accent: #1f4e8c;
+  --accent-clair: #e8eef7;
+  --texte: #1d1d1f;
+  --gris: #6b6b70;
+  --bord: #d6d6da;
+  --fond: #f5f5f7;
+  --ok: #1e7b45;
+  --alerte: #a15c00;
+  --erreur: #b3261e;
+  font-family: 'Segoe UI', Calibri, system-ui, sans-serif;
+  color: var(--texte);
+  background: var(--fond);
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: var(--accent); }
+h1 { font-size: 1.45rem; margin: 0 0 1rem; }
+h2 { font-size: 1.05rem; margin: 0 0 .75rem; }
+
+/* En-tête */
+.entete { background: #333; color: #fff; display: flex; align-items: center; gap: 1.5rem; padding: .7rem 1.5rem; }
+.entete .marque { font-weight: 700; font-size: 1.1rem; color: #fff; text-decoration: none; display: flex; align-items: center; gap: .75rem; }
+.entete .marque img { height: 38px; width: auto; background: #fff; border-radius: 6px; padding: 3px 8px; display: block; }
+.entete nav { display: flex; gap: 1rem; flex: 1; }
+.entete nav a { color: #ddd; text-decoration: none; padding: .2rem 0; }
+.entete nav a.active { color: #fff; border-bottom: 2px solid #fff; }
+.entete .utilisateur { font-size: .9rem; color: #ddd; }
+.entete button { background: transparent; color: #fff; border: 1px solid #888; }
+
+main { max-width: 1100px; margin: 1.5rem auto; padding: 0 1.25rem 3rem; }
+
+/* Cartes et grilles */
+.carte { background: #fff; border: 1px solid var(--bord); border-radius: 8px; padding: 1.1rem 1.25rem; margin-bottom: 1rem; }
+.grille-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+.grille-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: .9rem; }
+@media (max-width: 800px) { .grille-2, .grille-3 { grid-template-columns: 1fr; } }
+.ligne { display: flex; gap: .75rem; align-items: center; flex-wrap: wrap; }
+.entre { justify-content: space-between; }
+.droite { justify-content: flex-end; }
+
+/* Formulaires */
+label { display: block; font-size: .88rem; color: #444; margin-bottom: .3rem; }
+input, select, textarea {
+  width: 100%; font: inherit; padding: .55rem .65rem; border: 1px solid #b9b9be; border-radius: 6px; background: #fff;
+}
+textarea { min-height: 90px; resize: vertical; }
+input:focus, select:focus, textarea:focus { outline: 2px solid var(--accent-clair); border-color: var(--accent); }
+.champ { margin-bottom: .9rem; }
+
+button, .bouton {
+  font: inherit; cursor: pointer; border-radius: 6px; padding: .55rem 1rem; border: 1px solid var(--accent);
+  background: var(--accent); color: #fff; text-decoration: none; display: inline-block;
+}
+button.secondaire, .bouton.secondaire { background: #fff; color: var(--accent); }
+button.petit { padding: .3rem .7rem; font-size: .88rem; }
+button:disabled { opacity: .55; cursor: not-allowed; }
+
+/* Messages */
+.message { padding: .75rem 1rem; border-radius: 6px; margin-bottom: 1rem; border: 1px solid; }
+.message.erreur { color: var(--erreur); background: #fdeceb; border-color: #f3c3bf; }
+.message.succes { color: var(--ok); background: #e9f6ee; border-color: #b8e0c6; }
+.message.alerte { color: var(--alerte); background: #fff5e6; border-color: #f2d3a2; }
+
+/* Badges de statut */
+.badge { display: inline-block; padding: .15rem .65rem; border-radius: 999px; font-size: .8rem; border: 1px solid #999; background: #eee; white-space: nowrap; }
+.badge.SOUMISE { background: var(--accent-clair); border-color: var(--accent); color: var(--accent); }
+.badge.INCOMPLETE { background: #fff5e6; border-color: var(--alerte); color: var(--alerte); }
+.badge.VALIDEE, .badge.CONVENTION_SIGNEE { background: #e9f6ee; border-color: var(--ok); color: var(--ok); }
+.badge.REFUSEE { background: #fdeceb; border-color: var(--erreur); color: var(--erreur); }
+
+/* Tableaux */
+table { width: 100%; border-collapse: collapse; background: #fff; }
+th, td { text-align: left; padding: .6rem .7rem; border-bottom: 1px solid #e4e4e7; font-size: .93rem; }
+th { background: #ececef; font-weight: 600; }
+tr.cliquable { cursor: pointer; }
+tr.cliquable:hover td { background: #f7f9fc; }
+
+/* Compteurs (maquette wf4) */
+.compteur { background: #fff; border: 1px solid var(--bord); border-radius: 8px; padding: .8rem 1rem; display: flex; gap: .8rem; align-items: baseline; cursor: pointer; }
+.compteur strong { font-size: 1.6rem; }
+.compteur.actif { border-color: var(--accent); box-shadow: inset 0 0 0 1px var(--accent); }
+
+/* Frise des statuts (maquette wf3) */
+.frise { display: flex; align-items: flex-start; margin: .5rem 0 1.5rem; }
+.etape { flex: 1; text-align: center; position: relative; font-size: .88rem; color: var(--gris); }
+.etape .rond { width: 22px; height: 22px; border-radius: 50%; border: 2px solid #999; background: #fff; margin: 0 auto .4rem; position: relative; z-index: 1; }
+.etape::before { content: ''; position: absolute; top: 11px; left: -50%; width: 100%; border-top: 2px dashed #bbb; }
+.etape:first-child::before { display: none; }
+.etape.faite { color: var(--texte); }
+.etape.faite .rond { background: #333; border-color: #333; }
+.etape.faite::before { border-top: 2px solid #333; }
+.etape.courante { font-weight: 700; color: var(--texte); }
+.etape.echec .rond { background: var(--erreur); border-color: var(--erreur); }
+
+/* Listes détails / historique */
+dl.details { display: grid; grid-template-columns: 9rem 1fr; gap: .45rem .75rem; margin: 0; }
+dl.details dt { color: var(--gris); }
+dl.details dd { margin: 0; }
+ul.historique { list-style: none; padding: 0; margin: 0; }
+ul.historique li { display: flex; gap: .9rem; padding: .35rem 0; border-bottom: 1px dashed #e4e4e7; font-size: .92rem; }
+ul.historique .quand { color: var(--gris); min-width: 8.5rem; }
+ul.historique .qui { color: var(--gris); margin-left: auto; font-size: .85rem; }
+
+/* Pièces jointes (maquette wf2) */
+.piece { display: flex; align-items: center; gap: .75rem; padding: .55rem .75rem; border: 1px solid var(--bord); border-radius: 6px; background: #fafafa; margin-bottom: .5rem; }
+.piece .nom { flex: 1; }
+.piece .etat-ok { color: var(--ok); font-weight: 600; }
+.piece .etat-manquant { color: var(--alerte); font-weight: 600; }
+.piece input[type=file] { width: auto; padding: .2rem; border: none; background: transparent; }
+
+/* Page de connexion (maquette wf1) */
+.connexion { max-width: 380px; margin: 4rem auto; }
+.connexion .logo img { width: 200px; max-width: 100%; height: auto; display: block; margin: 0 auto .5rem; }
+.connexion .logo { text-align: center; font-weight: 700; color: var(--accent); letter-spacing: .05em; margin-bottom: .25rem; font-size: 1.5rem; }
+.connexion .sous-titre { text-align: center; color: var(--gris); margin-bottom: 1.5rem; }
+.aide { font-size: .82rem; color: var(--gris); margin-top: 1rem; line-height: 1.5; }
+.vide { color: var(--gris); font-style: italic; }
+.mini { font-size: .85rem; color: var(--gris); }
+.check-ok { color: var(--ok); }
+.check-ko { color: var(--erreur); }
